@@ -1,1 +1,2 @@
-Birinci loyiham
+Birinchi loyiham
+
